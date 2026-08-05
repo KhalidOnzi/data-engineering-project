@@ -1,0 +1,13 @@
+{
+  "rejected_at": "2026-08-05T22:46:36.831741+00:00",
+  "source": "sdaia.events.dlq",
+  "rejection_reason": "event_id: Field required",
+  "raw": {
+    "customer_id": "cust-y",
+    "event_type": "login",
+    "amount": 0,
+    "currency": "SAR",
+    "channel": "web",
+    "event_ts": "2026-08-01T00:00:00Z"
+  }
+}

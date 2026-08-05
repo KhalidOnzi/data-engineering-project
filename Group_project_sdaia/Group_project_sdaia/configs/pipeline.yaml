@@ -1,0 +1,50 @@
+project:
+  name: Group_project_sdaia
+  data_root: data
+
+kafka:
+  bootstrap_servers: localhost:9092
+  # When Docker Kafka is unavailable, the local file broker is used automatically.
+  use_local_broker: true
+  topics:
+    events: sdaia.events
+    dlq: sdaia.events.dlq
+  consumer_group: sdaia-ingestion
+
+paths:
+  sample_events: data/sample/events.jsonl
+  sample_docs: data/sample/docs
+  quarantine: data/quarantine
+  delta_bronze: data/delta/bronze/events
+  delta_silver: data/delta/silver/events
+  delta_gold: data/delta/gold/daily_metrics
+  rag_index: data/rag/index
+  lineage_events: data/lineage/events.jsonl
+  quality_reports: data/quality
+
+ingestion:
+  batch_size: 50
+
+lakehouse:
+  business_key: event_id
+
+rag:
+  chunk_size: 400
+  chunk_overlap: 80
+  top_k_dense: 8
+  top_k_bm25: 8
+  top_k_fused: 6
+  top_k_rerank: 3
+  embedding_model: sentence-transformers/all-MiniLM-L6-v2
+  # Falls back to HashingVectorizer embeddings when sentence-transformers is unavailable
+  cross_encoder_model: cross-encoder/ms-marco-MiniLM-L-6-v2
+
+quality:
+  min_row_count: 1
+  max_null_rate: 0.05
+  required_columns:
+    - event_id
+    - customer_id
+    - event_type
+    - amount
+    - event_ts

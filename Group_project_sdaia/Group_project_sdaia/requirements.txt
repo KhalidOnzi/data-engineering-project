@@ -1,0 +1,16 @@
+# Core (verified on Python 3.14 without heavy ML wheels)
+pydantic>=2.0
+pandas>=2.0
+numpy>=2.0
+pyarrow>=14.0
+pyyaml>=6.0
+tenacity>=8.0
+rank-bm25>=0.2.2
+
+# Optional enhancements (install when environment supports them):
+# deltalake>=0.18.0
+# great-expectations>=0.18.0
+# openlineage-python>=1.10.0
+# sentence-transformers>=2.2.0
+# kafka-python>=2.0.2
+# apache-airflow>=2.8.0

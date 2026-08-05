@@ -1,0 +1,133 @@
+[
+  {
+    "event_id": "evt-001",
+    "customer_id": "cust-100",
+    "event_type": "signup",
+    "amount": 0.0,
+    "currency": "SAR",
+    "channel": "web",
+    "event_ts": "2026-08-01T08:00:00Z",
+    "payload": {
+      "plan": "starter"
+    }
+  },
+  {
+    "event_id": "evt-002",
+    "customer_id": "cust-100",
+    "event_type": "purchase",
+    "amount": 199.5,
+    "currency": "SAR",
+    "channel": "web",
+    "event_ts": "2026-08-01T09:15:00Z",
+    "payload": {
+      "sku": "COURSE-AI-101"
+    }
+  },
+  {
+    "event_id": "evt-003",
+    "customer_id": "cust-101",
+    "event_type": "login",
+    "amount": 0.0,
+    "currency": "SAR",
+    "channel": "mobile",
+    "event_ts": "2026-08-01T10:00:00Z",
+    "payload": {
+      "device": "ios"
+    }
+  },
+  {
+    "event_id": "evt-004",
+    "customer_id": "cust-102",
+    "event_type": "purchase",
+    "amount": 49.0,
+    "currency": "SAR",
+    "channel": "mobile",
+    "event_ts": "2026-08-01T11:30:00Z",
+    "payload": {
+      "sku": "LAB-DE-01"
+    }
+  },
+  {
+    "event_id": "evt-005",
+    "customer_id": "cust-101",
+    "event_type": "support",
+    "amount": 0.0,
+    "currency": "SAR",
+    "channel": "chat",
+    "event_ts": "2026-08-01T12:00:00Z",
+    "payload": {
+      "ticket": "T-900"
+    }
+  },
+  {
+    "event_id": "evt-006",
+    "customer_id": "cust-103",
+    "event_type": "purchase",
+    "amount": 320.0,
+    "currency": "SAR",
+    "channel": "web",
+    "event_ts": "2026-08-02T08:45:00Z",
+    "payload": {
+      "sku": "COURSE-RAG-201"
+    }
+  },
+  {
+    "event_id": "evt-007",
+    "customer_id": "cust-100",
+    "event_type": "refund",
+    "amount": 199.5,
+    "currency": "SAR",
+    "channel": "web",
+    "event_ts": "2026-08-02T14:00:00Z",
+    "payload": {
+      "reason": "duplicate"
+    }
+  },
+  {
+    "event_id": "evt-008",
+    "customer_id": "cust-104",
+    "event_type": "signup",
+    "amount": 0.0,
+    "currency": "SAR",
+    "channel": "partner",
+    "event_ts": "2026-08-02T16:20:00Z",
+    "payload": {
+      "partner": "SDAIA"
+    }
+  },
+  {
+    "event_id": "evt-009",
+    "customer_id": "cust-102",
+    "event_type": "purchase",
+    "amount": 75.25,
+    "currency": "SAR",
+    "channel": "web",
+    "event_ts": "2026-08-03T09:10:00Z",
+    "payload": {
+      "sku": "BOOK-DE"
+    }
+  },
+  {
+    "event_id": "evt-010",
+    "customer_id": "cust-105",
+    "event_type": "login",
+    "amount": 0.0,
+    "currency": "SAR",
+    "channel": "web",
+    "event_ts": "2026-08-03T10:00:00Z",
+    "payload": {}
+  },
+  {
+    "event_id": "evt-002",
+    "customer_id": "cust-100",
+    "event_type": "purchase",
+    "amount": 189.0,
+    "currency": "SAR",
+    "channel": "web",
+    "event_ts": "2026-08-03T11:00:00Z",
+    "payload": {
+      "sku": "COURSE-AI-101",
+      "note": "price correction upsert"
+    }
+  }
+]
