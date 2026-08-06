@@ -1,5 +1,10 @@
 # Group_project_sdaia
 
+The contributors in this project are :
+  Khalidonzi
+  Suliman41
+  ibrahimazizz
+
 End-to-end **data engineering + AI** project covering all rubric deliverables:
 
 | # | Deliverable | Points | Implemented |
